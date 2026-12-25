@@ -698,6 +698,308 @@ True
 
 # JAVA LOGICAL OPERATORS
 ### Definisi
+Logical Operators adalah operator yang digunakan untuk menggabungkan dua atau lebih kondisi dalam program. Operator ini membantu program menentukan apakah suatu kondisi bernilai benar (true) atau salah (false).
+
+Logical Operators biasanya digunakan bersama Comparison Operators untuk memeriksa beberapa kondisi sekaligus.
+### Jenis-Jenis Logical Operators
+- && (Logical AND) : Menghasilkan true jika kedua kondisi bernilai benar. Jika salah satunya salah, hasilnya false.
+- || (Logical OR) : Menghasilkan true jika salah satu atau kedua kondisi bernilai benar. Hasilnya false jika keduanya salah.
+- ! (Logical NOT) : Membalikkan hasil suatu kondisi. Jika awalnya true, hasilnya menjadi false, begitu juga sebaliknya.
+
+# Real-Life Example: Login Check (Pengecekan Login)
+Logical Operators bisa digunakan dalam kehidupan sehari-hari, misalnya untuk memeriksa status login dan hak akses pengguna. Dengan operator ini, program bisa menentukan apakah seseorang sudah login, termasuk admin, atau memiliki izin untuk masuk.
+### contoh 
+Java
+
+boolean isLoggedIn = true;
+boolean isAdmin = false;
+
+System.out.println("Regular user: " + (isLoggedIn && !isAdmin));
+System.out.println("Has access: " + (isLoggedIn || isAdmin));
+System.out.println("Not logged in: " + (!isLoggedIn));
+
+Output :
+Regular user: true
+Has access: true
+Not logged in: false
+
+- Regular user menghasilkan true karena pengguna sudah login dan bukan admin.
+- Has access menghasilkan true karena pengguna sudah login.
+- Not logged in menghasilkan false karena pengguna sudah login.
+### 5 Contoh Logical Operators
+### 1. Logical AND (&&)
+Digunakan untuk memeriksa dua kondisi. Hasilnya true jika kedua kondisi terpenuhi.
+
+Java
+
+int umur = 20;
+int tinggi = 170;
+
+System.out.println(umur >= 18 && tinggi >= 160);
+
+Output :
+True
+
+### 2. Logical OR (||)
+Digunakan untuk memeriksa dua kondisi. Hasilnya true jika salah satu kondisi terpenuhi.
+
+Java 
+
+int nilai = 80;
+int kehadiran = 60;
+
+System.out.println(nilai >= 75 || kehadiran >= 80);
+
+Output :
+True
+### 3. Logical NOT (!)
+Digunakan untuk membalikkan hasil dari suatu kondisi.
+
+Java
+
+boolean hujan = true;
+
+System.out.println(!hujan);
+
+Output : 
+False
+### 4. Menggabungkan AND dan OR (&& dan ||)
+Digunakan untuk memeriksa beberapa kondisi sekaligus dengan menggabungkan operator AND dan OR.
+
+Java
+
+int nilai = 85;
+boolean tugasSelesai = true;
+
+System.out.println(nilai >= 75 && tugasSelesai || nilai >= 90);
+
+Output :
+True
+### 5. Menggabungkan NOT dan AND (! dan &&)
+Digunakan untuk memeriksa dua kondisi, sekaligus membalikkan salah satu kondisi.
+
+Java
+
+boolean sudahLogin = true;
+boolean akunDiblokir = false;
+
+System.out.println(sudahLogin && !akunDiblokir);
+
+Output :
+True
+
+# JAVA OPERATOR PRECEDENCE (Urutan Prioritas Operator Java)
+Java Operator Precedence adalah aturan yang menentukan operator mana yang harus dikerjakan terlebih dahulu ketika dalam satu perhitungan terdapat beberapa operator.
+
+Contohnya, perkalian akan dikerjakan lebih dulu daripada penjumlahan. Jadi, Java tidak menghitung semua operasi secara berurutan dari kiri ke kanan, tetapi mengikuti aturan prioritas operator.
+### contoh w3school
+Java
+
+int result1 = 2 + 3 * 4;
+int result2 = (2 + 3) * 4;
+
+System.out.println(result1);
+System.out.println(result2);
+
+Output :
+14
+20
+
+Pada perhitungan 2 + 3 * 4, perkalian dikerjakan terlebih dahulu karena memiliki prioritas lebih tinggi daripada penjumlahan.
+- 2 + 3 * 4 = 2 + 12 = 14
+- (2 + 3) * 4 = 5 * 4 = 20
+Jika ingin penjumlahan dikerjakan terlebih dahulu, kita bisa menggunakan tanda kurung ( ).
+### Order of Operations (Urutan Pengerjaan Operator)
+Berikut urutan prioritas beberapa operator Java, mulai dari yang paling tinggi hingga paling rendah:
+- () : Tanda kurung, dikerjakan paling pertama.
+- *, /, % : Perkalian, pembagian, dan sisa hasil pembagian.
+- +, - : Penjumlahan dan pengurangan.
+- >, <, >=, <= : Operator perbandingan.
+- ==, != : Memeriksa apakah dua nilai sama atau berbeda.
+- && : Logical AND.
+- || : Logical OR.
+- = : Memberikan nilai ke variabel.
+### Another Example (Contoh Lain)
+Penjumlahan dan pengurangan dengan tingkat prioritas yang sama akan dikerjakan dari kiri ke kanan, kecuali jika menggunakan tanda kurung.
+
+Java
+
+int result1 = 10 - 2 + 5;
+int result2 = 10 - (2 + 5);
+
+System.out.println(result1);
+System.out.println(result2);
+
+Output : 
+13
+3
+
+- 10 - 2 + 5 = 8 + 5 = 13, karena dihitung dari kiri ke kanan.
+- 10 - (2 + 5) = 10 - 7 = 3, karena bagian di dalam tanda kurung dikerjakan terlebih dahulu.
+Tanda kurung selalu memiliki prioritas paling tinggi. Gunakan tanda kurung untuk mengatur bagian mana yang ingin dihitung terlebih dahulu.
+### 5 Contoh Java Operator Precedence
+### 1. Perkalian Sebelum Penjumlahan
+Perkalian dikerjakan lebih dahulu daripada penjumlahan.
+
+Java 
+
+int hasil = 5 + 3 * 2;
+System.out.println(hasil);
+
+Output : 
+11
+### 2. Pembagian Sebelum Pengurangan
+Pembagian dikerjakan lebih dahulu daripada pengurangan.
+
+Java
+
+int hasil = 20 - 12 / 3;
+System.out.println(hasil);
+
+Output :
+16
+### 3. Menggunakan Tanda Kurung
+Tanda kurung membuat operasi di dalamnya dikerjakan terlebih dahulu.
+
+Java
+
+int hasil = (5 + 3) * 2;
+System.out.println(hasil);
+
+Output :
+16
+### 4. Penjumlahan dan Pengurangan
+Jika operator memiliki tingkat prioritas yang sama, perhitungan dilakukan dari kiri ke kanan.
+
+Java
+
+int hasil = 15 - 5 + 10;
+System.out.println(hasil);
+
+Output :
+20
+### 5. Menggabungkan Beberapa Operator
+Java akan mengerjakan perkalian terlebih dahulu, kemudian penjumlahan dan pengurangan.
+
+Java
+
+int hasil = 20 + 5 * 2 - 10;
+System.out.println(hasil);
+
+Output : 
+20
+
+# JAVA OPERATORS CODE CHALLENGE
+### Definisi
+Program ini digunakan untuk menghitung total harga barang dengan cara menjumlahkan harga barang dan biaya pengiriman.
+### Instruksi
+Di dalam main(), lakukan langkah-langkah berikut:
+1. Buat dua variabel bertipe int dengan nama itemPrice dan shippingCost, lalu masukkan nilainya.
+2. Buat variabel baru bernama sum dengan tipe data int.
+3. Jumlahkan nilai itemPrice dan shippingCost, kemudian simpan hasilnya ke dalam variabel sum.
+4. Tampilkan hasil total biaya menggunakan System.out.println().
+Petunjuk: Gunakan operator penjumlahan (+) untuk menghitung total harga.
+### 5 Contoh Java Operators Code Challenge
+### 1. Menghitung Total Harga Barang
+Program ini digunakan untuk menghitung jumlah uang yang harus dibayar ketika membeli barang, termasuk biaya pengirimannya.
+
+Java 
+
+public class Main {
+    public static void main(String[] args) {
+        int itemPrice = 50000;
+        int shippingCost = 10000;
+
+        int sum = itemPrice + shippingCost;
+
+        System.out.println("Total cost: " + sum);
+    }
+}
+
+Output :
+Total cost: 60000
+
+Variabel itemPrice berisi harga barang sebesar 50.000, sedangkan shippingCost berisi biaya pengiriman sebesar 10.000. Kedua nilai tersebut dijumlahkan menggunakan operator +, kemudian hasilnya disimpan ke dalam variabel sum. Jadi, total uang yang harus dibayar adalah 60.000.
+### 2. Menghitung Total Harga Dua Barang
+Program ini digunakan untuk menjumlahkan harga dua barang yang dibeli.
+
+Java
+
+public class Main {
+    public static void main(String[] args) {
+        int itemPrice = 25000;
+        int secondItem = 15000;
+
+        int sum = itemPrice + secondItem;
+
+        System.out.println("Total price: " + sum);
+    }
+}
+
+Output :
+Total price: 40000
+
+Variabel itemPrice berisi harga barang pertama sebesar 25.000 dan secondItem berisi harga barang kedua sebesar 15.000. Kedua harga tersebut dijumlahkan, sehingga total harga yang harus dibayar adalah 40.000.
+### 3. Menghitung Total Belanja
+Program ini digunakan untuk menghitung total belanja dari dua jenis barang yang berbeda.
+
+Java
+
+public class Main {
+    public static void main(String[] args) {
+        int foodPrice = 30000;
+        int drinkPrice = 10000;
+
+        int sum = foodPrice + drinkPrice;
+
+        System.out.println("Total shopping: " + sum);
+    }
+}
+
+Output :
+Total shopping: 40000
+
+Variabel foodPrice menyimpan harga makanan sebesar 30.000, sedangkan drinkPrice menyimpan harga minuman sebesar 10.000. Kedua harga tersebut dijumlahkan untuk mendapatkan total belanja sebesar 40.000.
+### 4. Menghitung Total Uang Tabungan
+Program ini digunakan untuk mengetahui jumlah tabungan setelah mendapatkan tambahan uang.
+
+Java
+
+public class Main {
+    public static void main(String[] args) {
+        int savings = 100000;
+        int additionalMoney = 50000;
+
+        int sum = savings + additionalMoney;
+
+        System.out.println("Total savings: " + sum);
+    }
+}
+
+Output :
+Total savings: 150000
+
+Variabel savings berisi uang tabungan sebesar 100.000, kemudian ada tambahan uang sebesar 50.000 yang disimpan dalam additionalMoney. Kedua nilai tersebut dijumlahkan sehingga total tabungan sekarang menjadi 150.000.
+### 5. Menghitung Total Biaya Makan
+Program ini digunakan untuk menghitung total biaya makan berdasarkan harga makanan dan minuman yang dipesan.
+
+Java
+
+public class Main {
+    public static void main(String[] args) {
+        int foodCost = 20000;
+        int drinkCost = 8000;
+
+        int sum = foodCost + drinkCost;
+
+        System.out.println("Total cost: " + sum);
+    }
+}
+
+Output :
+Total cost: 28000
+
+Variabel foodCost menyimpan harga makanan sebesar 20.000 dan drinkCost menyimpan harga minuman sebesar 8.000. Setelah kedua nilai dijumlahkan menggunakan operator +, hasilnya adalah 28.000. Jadi, total biaya yang perlu dibayar untuk makanan dan minuman tersebut adalah 28.000.
 
 
 
