@@ -1,3 +1,8 @@
+### title : Node Modules, Node ES Modules, and Node NPM
+### sorts : 1
+### terms : Node.js, Node Modules, ES Modules, NPM
+### owner : Naura Poppy Kirana
+### description : Dokumentasi mengenai Node.js Modules, ES Modules, dan NPM (Node Package Manager), termasuk fungsi dan cara penggunaannya.
 # NODE.JS MODULES
 ### Definisi
 Module adalah bagian dari kode program yang dipisahkan ke dalam beberapa file agar kode lebih rapi dan mudah digunakan kembali. Dengan adanya module, kita tidak perlu menulis semua kode dalam satu file saja.
