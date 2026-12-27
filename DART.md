@@ -1,3 +1,8 @@
+### Title : Dart String
+### Sort  : 1
+### Terms : Dart String, Dart String Interpolation, Dart String Methods
+### Owner : Naura Poppy Kirana
+### Description : Dokumentasi mengenai tipe data String dalam Dart, termasuk penggunaan String Interpolation dan berbagai metode untuk memanipulasi teks.
 # Dart Strings
 String adalah tipe data yang digunakan untuk menyimpan teks, seperti nama seseorang, kalimat, alamat, atau informasi lainnya.
 
