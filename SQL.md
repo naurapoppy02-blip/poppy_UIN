@@ -126,11 +126,84 @@ VALUES
 ('Siti Rahma', 'Siti', 'Jl. Mawar No. 10', 'Semarang', '50123', 'Indonesia');
 
 setiap kelompok data dipisahkan menggunakan tanda koma (,). Dengan begitu, SQL dapat membedakan satu data dengan data lainnya.
+### Attribute
+Beberapa elemen penting yang digunakan dalam perintah INSERT INTO:
+
+INSERT INTO: Perintah untuk menambahkan data baru ke dalam tabel.
+
+VALUES: Menentukan nilai yang akan dimasukkan ke dalam kolom.
+
+nama_tabel: Menentukan tabel tujuan penyimpanan data.
+
+Nama Kolom: Menentukan kolom yang akan menerima data.
+
+AUTO_INCREMENT: Fitur yang memungkinkan database menghasilkan nilai angka secara otomatis untuk suatu kolom.
+
+NULL: Menunjukkan bahwa suatu kolom tidak memiliki nilai yang diberikan.
+### Example
+### Code Snippet 1 — Menambahkan Data Mahasiswa
+sql
+
+INSERT INTO Mahasiswa
+(NIM, NamaMahasiswa, Jurusan, Kota)
+VALUES
+('23001', 'Aulia Putri', 'Informatika', 'Tangerang');
+
+Pada contoh ini, saya menambahkan satu data mahasiswa baru ke dalam tabel Mahasiswa. Data yang dimasukkan terdiri dari NIM, nama mahasiswa, jurusan, dan kota asal.
+### Code Snippet 2 — Menambahkan Data Buku Tanpa Menuliskan Nama Kolom
+sql
+
+INSERT INTO Buku
+VALUES
+('BK001', 'Laskar Pelangi', 'Andrea Hirata', 2005);
+
+Pada contoh ini, saya memasukkan data buku tanpa menuliskan nama kolom. Urutan nilai yang dimasukkan harus sesuai dengan urutan kolom yang terdapat pada tabel Buku.
+### Code Snippet 3 - Menambahkan Data Barang pada Kolom Tertentu
+sql
+
+INSERT INTO Barang
+(KodeBarang, NamaBarang, Harga)
+VALUES
+('BR001', 'Mouse Wireless', 85000);
+
+Pada contoh ini, saya hanya memasukkan data ke dalam tiga kolom, yaitu KodeBarang, NamaBarang, dan Harga. Kolom Stok tidak diisi sehingga akan bernilai NULL jika kolom tersebut memperbolehkannya dan tidak memiliki nilai default.
+### Code Snippet 4 - Menambahkan Beberapa Data Pelanggan Sekaligus
+sql
+
+INSERT INTO Pelanggan
+(IDPelanggan, NamaPelanggan, Kota)
+VALUES
+('P001', 'Rani Amelia', 'Jakarta'),
+('P002', 'Dimas Pratama', 'Bandung'),
+('P003', 'Salsa Putri', 'Bogor');
+
+digunakan untuk menambahkan tiga data pelanggan sekaligus ke dalam tabel Pelanggan. Setiap kelompok data dipisahkan menggunakan tanda koma agar SQL dapat membedakan setiap record.
+###  5. Menambahkan Data Transaksi
+sql
+
+INSERT INTO Transaksi
+(NoTransaksi, NamaPembeli, TotalBelanja)
+VALUES
+('TR001', 'Andi Saputra', 150000);
+
+Pada contoh ini, saya menambahkan data transaksi baru ke dalam tabel Transaksi. Data yang dimasukkan berupa nomor transaksi, nama pembeli, dan total belanja.
+### Security and Privacy
+Security and Privacy
+
+Perintah INSERT INTO digunakan untuk menambahkan data ke dalam database. Oleh karena itu, data yang dimasukkan perlu diperhatikan agar tidak menyimpan informasi yang tidak seharusnya.
+
+Jika data berasal dari input pengguna, penggunaan prepared statements atau parameterized queries dapat membantu mencegah SQL Injection.
+### Compatibility
+Perintah INSERT INTO merupakan bagian dari SQL yang digunakan pada berbagai sistem database relasional. Namun, beberapa fitur dan detail sintaks dapat berbeda tergantung pada sistem database yang digunakan.
+### Reference
+W3Schools. (n.d.). SQL INSERT INTO Statement. https://www.w3schools.com/sql/sql_insert.asp
+
 # SQL NULL Values
 Dalam SQL, NULL digunakan untuk menunjukkan bahwa suatu kolom di dalam tabel tidak memiliki data atau nilainya belum diketahui.
 
 Penggunaan NULL biasanya ditemukan pada kolom yang tidak wajib diisi, sehingga ketika sebuah data baru ditambahkan, kolom tersebut boleh dibiarkan tanpa nilai.
 ### 1. Apa Itu NULL Value?
+### General
 NULL Value merupakan kondisi ketika suatu kolom di dalam database tidak memiliki informasi yang tersedia, baik karena datanya belum dimasukkan, belum diketahui, maupun tidak berlaku.
 
 Perlu diketahui bahwa NULL berbeda dengan angka 0 (0) atau teks kosong (''). Ketiganya memiliki arti yang berbeda.
@@ -205,57 +278,22 @@ Contohnya mencari pelanggan yang belum memiliki alamat.
 Digunakan untuk mencari data yang tidak bernilai NULL. 
 Menampilkan kolom yang sudah memiliki nilai.
 Contohnya mencari pelanggan yang sudah memiliki alamat.
+### Attribute
+Beberapa elemen penting yang digunakan dalam SQL NULL Values:
 
-### CONTOH SQL INSERT INTO Statement
-### 1. Menambahkan Data Mahasiswa
-sql
+NULL: Menunjukkan bahwa suatu kolom tidak memiliki nilai atau nilainya belum diketahui.
 
-INSERT INTO Mahasiswa
-(NIM, NamaMahasiswa, Jurusan, Kota)
-VALUES
-('23001', 'Aulia Putri', 'Informatika', 'Tangerang');
+IS NULL: Operator untuk memeriksa apakah suatu kolom memiliki nilai NULL.
 
-Pada contoh ini, saya menambahkan satu data mahasiswa baru ke dalam tabel Mahasiswa. Data yang dimasukkan terdiri dari NIM, nama mahasiswa, jurusan, dan kota asal.
-### 2. Menambahkan Data Buku Tanpa Menuliskan Nama Kolom
-sql
+IS NOT NULL: Operator untuk memeriksa apakah suatu kolom tidak memiliki nilai NULL.
 
-INSERT INTO Buku
-VALUES
-('BK001', 'Laskar Pelangi', 'Andrea Hirata', 2005);
+WHERE: Klausa untuk menentukan kondisi data yang ingin ditampilkan.
 
-Pada contoh ini, saya memasukkan data buku tanpa menuliskan nama kolom. Urutan nilai yang dimasukkan harus sesuai dengan urutan kolom yang terdapat pada tabel Buku.
-### 3. Menambahkan Data Barang pada Kolom Tertentu
-sql
+SELECT: Perintah untuk mengambil atau menampilkan data dari tabel.
 
-INSERT INTO Barang
-(KodeBarang, NamaBarang, Harga)
-VALUES
-('BR001', 'Mouse Wireless', 85000);
-
-Pada contoh ini, saya hanya memasukkan data ke dalam tiga kolom, yaitu KodeBarang, NamaBarang, dan Harga. Kolom Stok tidak diisi sehingga akan bernilai NULL jika kolom tersebut memperbolehkannya dan tidak memiliki nilai default.
-### 4. Menambahkan Beberapa Data Pelanggan Sekaligus
-sql
-
-INSERT INTO Pelanggan
-(IDPelanggan, NamaPelanggan, Kota)
-VALUES
-('P001', 'Rani Amelia', 'Jakarta'),
-('P002', 'Dimas Pratama', 'Bandung'),
-('P003', 'Salsa Putri', 'Bogor');
-
-digunakan untuk menambahkan tiga data pelanggan sekaligus ke dalam tabel Pelanggan. Setiap kelompok data dipisahkan menggunakan tanda koma agar SQL dapat membedakan setiap record.
-### 5. Menambahkan Data Transaksi
-sql
-
-INSERT INTO Transaksi
-(NoTransaksi, NamaPembeli, TotalBelanja)
-VALUES
-('TR001', 'Andi Saputra', 150000);
-
-Pada contoh ini, saya menambahkan data transaksi baru ke dalam tabel Transaksi. Data yang dimasukkan berupa nomor transaksi, nama pembeli, dan total belanja.
-
-### CONTOH SQL NULL Values
-### 1. Mencari Mahasiswa yang Belum Memiliki Nomor Telepon
+FROM: Menentukan tabel tempat data diambil.
+### Example
+### Code Snippet 1 — Mencari Mahasiswa yang Belum Memiliki Nomor Telepon
 sql
 
 SELECT NIM, NamaMahasiswa, NoTelepon
@@ -263,7 +301,7 @@ FROM Mahasiswa
 WHERE NoTelepon IS NULL;
 
 menggunakan IS NULL untuk mencari mahasiswa yang belum memiliki nomor telepon. SQL hanya akan menampilkan mahasiswa yang kolom NoTelepon-nya bernilai NULL.
-### 2. Mencari Buku yang Belum Memiliki Nama Penerbit
+### 2. Code Snippet 2 — Mencari Buku yang Belum Memiliki Nama Penerbit
 sql
 
 SELECT KodeBuku, JudulBuku, Penerbit
@@ -271,7 +309,7 @@ FROM Buku
 WHERE Penerbit IS NULL;
 
 digunakan untuk mencari buku yang belum memiliki informasi penerbit. Dengan menggunakan IS NULL, hanya buku yang kolom Penerbit-nya bernilai NULL yang akan ditampilkan.
-### 3. Menampilkan Barang yang Sudah Memiliki Harga
+### Code Snippet 3 - Menampilkan Barang yang Sudah Memiliki Harga
 sql
 
 SELECT KodeBarang, NamaBarang, Harga
@@ -279,7 +317,7 @@ FROM Barang
 WHERE Harga IS NOT NULL;
 
 menggunakan IS NOT NULL untuk menampilkan barang yang sudah memiliki harga. Barang yang kolom harganya masih bernilai NULL tidak akan ditampilkan.
-### 4. Menampilkan Pelanggan yang Sudah Memiliki Alamat
+### Code Snippet 4 - Menampilkan Pelanggan yang Sudah Memiliki Alamat
 sql
 
 SELECT IDPelanggan, NamaPelanggan, Alamat
@@ -287,7 +325,7 @@ FROM Pelanggan
 WHERE Alamat IS NOT NULL;
 
 digunakan untuk menampilkan pelanggan yang sudah memiliki informasi alamat. Dengan menggunakan IS NOT NULL, pelanggan yang alamatnya masih NULL tidak akan ikut ditampilkan.
-### 5. Mencari Transaksi yang Belum Memiliki Keterangan
+###   Code Snippet 5 - Mencari Transaksi yang Belum Memiliki Keterangan
 sql
 
 SELECT NoTransaksi, NamaPembeli, Keterangan
@@ -295,6 +333,12 @@ FROM Transaksi
 WHERE Keterangan IS NULL;
 
 Pada contoh ini, menggunakan IS NULL untuk mencari transaksi yang belum memiliki keterangan. Hasilnya hanya menampilkan transaksi yang kolom Keterangan-nya bernilai NULL.
+### Security and Privacy
+Materi SQL NULL Values membahas cara memeriksa data yang tidak memiliki nilai. Tidak terdapat pembahasan khusus mengenai dampak keamanan dan privasi dalam penggunaan operator IS NULL dan IS NOT NULL.
+### Compatibility
+Operator IS NULL dan IS NOT NULL digunakan dalam SQL untuk memeriksa nilai NULL pada berbagai sistem database relasional. Detail implementasi dapat bergantung pada sistem database yang digunakan.
+### Reference
+W3Schools. (n.d.). SQL NULL Values. https://www.w3schools.com/sql/sql_null_values.asp
 
 
 
