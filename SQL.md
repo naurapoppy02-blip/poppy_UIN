@@ -1,3 +1,9 @@
+### Title : SQL INSERT INTO dan SQL VALUES
+### Sort  : 1
+### Terms : SQL, INSERT INTO, VALUES
+### Owner : Naura Poppy Kirana
+### Description : Dokumentasi perintah INSERT INTO dan VALUES
+
 # SQL INSERT INTO Statement
 ### Definisi
 Perintah INSERT INTO digunakan untuk menambahkan data atau record baru ke dalam sebuah tabel di database.
