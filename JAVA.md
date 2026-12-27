@@ -1,3 +1,8 @@
+### Title : Java Type Casting & Java Operators
+### Sorts : 1
+### Terms : Java, Type Casting, Operators, Arithmetic, Assignment, Comparison, Logical, Precedence
+### Owner : Naura Poppy Kirana
+### Description : Dokumentasi mengenain konversi tipe data (Type Casting) dan operator dalam java, meliputi Arithmetic,Assignment, Comparison, Logical, dan Operator Precedence
 # JAVA TYPE CASTING
 ### Definisi
 Type Casting adalah proses mengubah suatu tipe data ke tipe data lainnya. Contohnya, mengubah tipe data int menjadi double.
@@ -137,6 +142,22 @@ Untuk menghitung persentasenya, variabel userScore diubah terlebih dahulu dari t
 Setelah itu, Java menghitung nilai persentase dengan membagi nilai pemain dengan nilai maksimal, kemudian mengalikannya dengan 100.
 
 Hasil akhirnya adalah 84.6%.
+### Attribute
+Beberapa elemen penting dalam Java Type Casting:
+
+Type Casting: Proses mengubah suatu tipe data menjadi tipe data lainnya.
+
+Widening Casting: Konversi tipe data yang lebih kecil ke tipe data yang lebih besar secara otomatis.
+
+Narrowing Casting: Konversi tipe data yang lebih besar ke tipe data yang lebih kecil secara manual.
+
+Automatic Casting: Proses konversi yang dilakukan secara otomatis oleh Java.
+
+Manual Casting: Proses konversi yang dilakukan dengan menuliskan tipe data tujuan di dalam tanda kurung.
+
+(int): Contoh penulisan casting untuk mengubah nilai menjadi int.
+
+(double): Contoh penulisan casting untuk mengubah nilai menjadi double.
 ### Contoh Tambahan 5. Menghitung Rata-Rata Nilai Siswa
 Java
 
@@ -158,7 +179,7 @@ Nilai 3: 90
 Rata-rata nilai: 85.0
 
 Pada contoh ini, saya menghitung rata-rata dari tiga nilai siswa. Semua nilai awalnya menggunakan tipe data int. Kemudian, hasil penjumlahan diubah menjadi double sebelum dibagi 3. Tujuannya agar hasil perhitungan dapat menampilkan angka desimal jika diperlukan.
-
+### 
 # JAVA OPERATORS
 ### Definisi
 Java Operators adalah simbol atau tanda yang digunakan untuk melakukan operasi pada variabel maupun nilai di dalam program Java.
