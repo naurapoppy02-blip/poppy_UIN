@@ -190,8 +190,30 @@ void main() {
 Pada contoh tersebut, kita membuat string baru dengan menggabungkan huruf S dan bagian teks lama yang dimulai dari indeks 1.
 
 Dengan begitu, nilai string awal tidak diubah secara langsung.
+### Attribute
+Beberapa properti dan karakter khusus yang digunakan dalam Dart Strings:
+
+String: Tipe data untuk menyimpan teks.
+
+Single Quotes (' '): Tanda petik satu untuk membuat string.
+
+Double Quotes (" "): Tanda petik dua untuk membuat string.
+
+Escape Characters: Karakter khusus yang menggunakan tanda \.
+
+Multi-line String: String yang terdiri dari beberapa baris.
+
+Raw String: String yang tidak memproses escape character dan interpolasi.
+
+Concatenation: Proses menggabungkan beberapa string.
+
+length: Properti untuk menghitung jumlah karakter.
+
+Index ([]): Digunakan untuk mengambil karakter berdasarkan posisi.
+
+Immutable: Sifat string yang tidak dapat diubah secara langsung.
 ### Contoh Materi Dart String
-### Contoh 1. Menyimpan nama Mahasiswa
+### Code Snippet 1 - Menyimpan nama Mahasiswa
 dart
 
 void main() {
@@ -202,7 +224,7 @@ void main() {
 Output :
 Naura Sabrina
 Variabel nama digunakan untuk menyimpan teks berupa nama mahasiswa dengan tipe data string.
-### Contoh 2. Menyimpan informasi kampus 
+### Code Snippet 2 - Menyimpan informasi kampus 
 dart
 
 void main() {
@@ -214,7 +236,7 @@ Output :
 UIN Syarif Hidayatullah Jakarta
 
 Penggunaan tanda petik dua untuk menyimpan sebuah teks.
-### Contoh 3. Menggabungkan dua teks (Concatenation)
+### Code Snippet 3 - Menggabungkan dua teks (Concatenation)
 dart
 
 void main() {
@@ -229,7 +251,7 @@ Output :
 Alya Putri
 
 Operator + digunakan untuk menggabungkan dua variabel String dengan tambahan spasi di antaranya.
-### Contoh 4. Menghitung panjang karakter
+### Code Snippet 4 - Menghitung panjang karakter
 dart
 
 void main() {
@@ -241,7 +263,7 @@ Output :
 12
 
 Properti length digunakan untuk menghitung jumlah karakter dalam sebuah string.
-### Contoh 5. Mengambil karakter berdasarkan indeks
+### Code Snippet 5 - Mengambil karakter berdasarkan indeks
 dart
 
 void main() {
@@ -258,7 +280,17 @@ buah [0] mengambil karakter pertama.
 buah [3] mengambil karakter pada indeks ke-3.
 
 buah[buah.length - 1] mengambil karakter terakhir.
+### Security and Privacy
 
+String dapat digunakan untuk menyimpan berbagai informasi, termasuk data pribadi seperti nama, alamat, dan informasi akun.
+
+Oleh karena itu, data sensitif tidak sebaiknya ditampilkan atau disimpan sembarangan. Jika string berisi informasi rahasia, pengelolaannya perlu memperhatikan keamanan dan privasi data.
+### Compatibility
+Dart Strings merupakan bagian dari fitur dasar bahasa pemrograman Dart. Penggunaannya dapat diterapkan dalam berbagai pengembangan aplikasi berbasis Dart, termasuk aplikasi Flutter.
+### Reference
+Dokumentasi bahasa pemrograman Dart: https://dart.dev/language/built-in-types#strings
+
+W3Schools. (n.d.). Dart Strings. https://www.w3schools.com/dart/dart_strings.php
 # Dart String Interpolation
 String interpolation merupakan cara untuk memasukkan nilai dari sebuah variabel atau hasil perhitungan langsung ke dalam sebuah teks (string).
 
@@ -430,8 +462,24 @@ Pada contoh tersebut, kita membuat struk pembelian sederhana yang berisi nama ba
 Nilai total harga dihitung secara otomatis menggunakan ${harga * jumlah}.
 
 Dengan begitu, kita bisa membuat teks beberapa baris yang berisi data variabel sekaligus tanpa harus menggabungkannya satu per satu.
+### Attribute
+Beberapa elemen penting yang digunakan dalam Dart String Interpolation:
+
+String Interpolation: Cara memasukkan nilai variabel atau ekspresi ke dalam string.
+
+Dollar Sign ($): Digunakan untuk memasukkan nilai variabel ke dalam string.
+
+Curly Braces (${}): Digunakan untuk memasukkan ekspresi, property, atau method ke dalam string.
+
+Expression: Ekspresi yang menghasilkan suatu nilai.
+
+Concatenation (+): Operator untuk menggabungkan beberapa string.
+
+Raw String (r): String yang tidak memproses interpolasi dan escape character.
+
+Multi-line String: String yang terdiri dari beberapa baris dan dapat menggunakan interpolasi.
 ### Contoh materi Dart String Interpolation
-### Contoh 1. Menampilkan nama mahasiswa
+### Code Snippet 1 - Menampilkan nama mahasiswa
 dart
 
 void main() {
@@ -443,7 +491,7 @@ Output :
 Nama Mahasiswa : Naura Poppy
 
 Tanda $ digunakan untuk memasukkan nilai variabel nama ke dalam sebuah kalimat.
-### Contoh 2. Menampilkan identitas mahasiswa
+### Code Snippet 2 - Menampilkan identitas mahasiswa
 dart
 
 void main() {
@@ -457,7 +505,7 @@ Output :
 Alya adalah mahasiswa Ilmu Perpustakaan semester 3.
 
 menggunakan beberapa variabel sekaligus dalam satu kalimat dengan string interpolation
-### Contoh 3. Menghitung total harga belanja
+### Code Snippet 3 - Menghitung total harga belanja
 dart
 
 void main() {
@@ -470,7 +518,7 @@ Output :
 Total belanja: 45000 rupiah
 
 ${} digunakan untuk memasukkan hasil perhitungan perkalian antara harga barang dan jumlah barang ke dalam string.
-### Contoh 4. Menampilkan informasi buku
+### Code Snippet 4 - Menampilkan informasi buku
 dart
 
 void main() {
@@ -484,7 +532,7 @@ Output :
 Buku laskar pelangi ditulis oleh Andrea Hirata pada tahun 2005.
 
 Beberapa variabel dengan tipe data berbeda dimasukkan ke dalam satu kalimat menggunakan string interpolation
-### Contoh 5. Menam[pilkan hasil pengolahan nama
+### Code Snippet 5 - Menampilkan hasil pengolahan nama
 dart
 
 void main() {
@@ -498,7 +546,18 @@ Nama: Naura
 Jumlah huruf: 5
 
 ${} digunakan untuk menjalankan method toUpperCase () dan mengambil properti length dari variabel nama.
+### Security and Privacy
+digunakan untuk menampilkan data dari variabel secara langsung ke dalam teks.
 
+Jika variabel berisi informasi pribadi atau data sensitif, pastikan informasi tersebut tidak ditampilkan kepada pihak yang tidak berwenang.
+
+Dalam aplikasi yang menampilkan input pengguna, data juga perlu diproses dan diamankan sesuai konteks penggunaannya.
+### Compatibility
+String interpolation merupakan fitur bawaan bahasa Dart sehingga dapat digunakan dalam berbagai proyek yang menggunakan Dart, termasuk pengembangan aplikasi Flutter.
+### Reference
+Dokumentasi bahasa pemrograman Dart: https://dart.dev/language/strings
+
+W3Schools. (n.d.). Dart Strings. https://www.w3schools.com/dart/dart_strings.php
 
 # Dart String Methods
 String methods merupakan kumpulan fungsi bawaan dalam Dart yang digunakan untuk mengolah atau memanipulasi teks (string).
@@ -669,8 +728,36 @@ void main() {
   print('Pensil'.padRight(8, '.') + '5000');
 }
 Pada contoh tersebut, tanda titik (.) ditambahkan di bagian kanan teks agar tampilannya lebih rapi.
-### Contoh materi Dart String Method
-### Contoh 1. Mengubah nama menjadi huruf kapital dan kecil 
+### Attribute
+Beberapa method dan properti yang digunakan dalam Dart String Methods:
+
+toUpperCase(): Mengubah seluruh huruf menjadi huruf kapital.
+
+toLowerCase(): Mengubah seluruh huruf menjadi huruf kecil.
+
+contains(): Memeriksa keberadaan teks tertentu dalam string.
+
+startsWith(): Memeriksa teks pada bagian awal string.
+
+endsWith(): Memeriksa teks pada bagian akhir string.
+
+indexOf(): Mencari posisi kemunculan pertama teks.
+
+lastIndexOf(): Mencari posisi kemunculan terakhir teks.
+
+substring(): Mengambil sebagian teks berdasarkan indeks.
+
+replaceAll(): Mengganti semua bagian teks yang sesuai.
+
+split(): Memisahkan string menjadi beberapa bagian dalam bentuk list.
+
+trim(): Menghapus spasi di bagian awal dan akhir string.
+
+padLeft(): Menambahkan karakter pada bagian kiri string.
+
+padRight(): Menambahkan karakter pada bagian kanan string.
+### Example materi Dart String Method
+### Code Snippet 1 - Mengubah nama menjadi huruf kapital dan kecil 
 dart
 
 void main() {
@@ -685,7 +772,7 @@ naura poppy
 
 toUpperCase() digunakan untuk mengubah seluruh huruf menjadi kapital.
 toLowerCase() digunakan untuk mengubah seluruh huruf menjadi kecil.
-### Contoh 2. Memeriksa isi alamat email
+### Code Snippet 2 - Memeriksa isi alamat email
 dart
 
 void main() {
@@ -703,7 +790,7 @@ true
 contains() memeriksa apakah teks tertentu terdapat dalam string.
 startWith() memeriksa bagian awal string.
 endsWith() memeriksa bagian akhir string.
-### Contoh 3. Mengambil sebagian teks
+### Code Snippet 3 - Mengambil sebagian teks
 dart
 
 void main() {
@@ -717,7 +804,7 @@ Belajar
 Pemrograman
 
 Method substring() digunakan untuk mengambil sebagian teks berdasarkan indeks awal dan indeks akhir.
-### Contoh 4. Mengganti kata dalam kalimat
+### Code Snippet 4 - Mengganti kata dalam kalimat
 dart
 
 void main() {
@@ -729,7 +816,7 @@ Output :
 Saya belajar dart setiap hari
 
 Method replaceAll() digunakan untuk mengganti semua teks yang sesuai dengan kata atau karakter baru.
-### Contoh 5. Menghapus spasi pada nama
+### Code Snippet 5 - Menghapus spasi pada nama
 dart
 
 void main() {
@@ -743,6 +830,17 @@ Sebelum: [  Alya Putri   ]
 Sesudah: [Alya Putri]
 
 Method trim() digunakan untuk menghapus spasi yang terdapat di bagian awal dan akhir string.
+### Security and Privacy
+String methods dapat digunakan untuk mengolah data teks, termasuk data yang berasal dari input pengguna.
+
+Method seperti trim() dapat membantu membersihkan spasi yang tidak diperlukan. Namun, method tersebut tidak secara otomatis menjamin bahwa input pengguna aman.
+
+Data yang dimasukkan pengguna tetap perlu divalidasi dan diproses sesuai kebutuhan aplikasi.
+### Reference
+
+Dokumentasi bahasa pemrograman Dart: https://api.dart.dev/dart-core/String-class.html
+
+W3Schools. (n.d.). Dart Strings. https://www.w3schools.com/dart/dart_strings.php
 
 
 
