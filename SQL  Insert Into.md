@@ -1,8 +1,8 @@
-### Title : SQL INSERT INTO dan SQL VALUES
+### Title : SQL INSERT INTO 
 ### Sort  : 1
-### Terms : SQL, INSERT INTO, VALUES
+### Terms : SQL, INSERT INTO 
 ### Owner : Naura Poppy Kirana
-### Description : Dokumentasi perintah INSERT INTO dan VALUES
+### Description : Dokumentasi perintah INSERT INTO
 
 # SQL INSERT INTO Statement
 ### Definisi
@@ -203,7 +203,6 @@ Jika data berasal dari input pengguna, penggunaan prepared statements atau param
 Perintah INSERT INTO merupakan bagian dari SQL yang digunakan pada berbagai sistem database relasional. Namun, beberapa fitur dan detail sintaks dapat berbeda tergantung pada sistem database yang digunakan.
 ### Reference
 W3Schools. (n.d.). SQL INSERT INTO Statement. https://www.w3schools.com/sql/sql_insert.asp
-
 # SQL NULL Values
 Dalam SQL, NULL digunakan untuk menunjukkan bahwa suatu kolom di dalam tabel tidak memiliki data atau nilainya belum diketahui.
 
