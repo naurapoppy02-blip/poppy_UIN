@@ -1,4 +1,5 @@
 ### Tittle : SQL VALUES
+### group  : SQL
 ### Sort   : 2
 ### Terms  : SQL, VALUES
 ### Owner  : Naura Poppy Kirana
