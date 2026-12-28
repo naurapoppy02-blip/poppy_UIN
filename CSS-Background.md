@@ -1,4 +1,5 @@
 ### title : CSS Backgrounds
+### group : CSS
 ### sorts : 1
 ### terms : CSS, Background, Background Color, Background Image, Background Repeat, Background Attachment, Background Shorthand
 ### owner : Naura Poppy Kirana
