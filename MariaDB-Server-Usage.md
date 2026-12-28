@@ -1,4 +1,5 @@
 ### title : Server Usage
+### group : MariaDB
 ### sorts : 1
 ### terms : MariaDB, Server Usage, Basics, Backup and Restore, Tables, Partitioning Tables, Stored Routines, Storage Engines, Triggers and Events, User-Defined Functions, Views
 ### owner : Naura Poppy Kirana
