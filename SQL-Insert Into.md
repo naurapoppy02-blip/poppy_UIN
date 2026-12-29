@@ -6,6 +6,7 @@
 ### Description : Dokumentasi perintah INSERT INTO
 
 # SQL INSERT INTO Statement
+
 ### Definisi
 Perintah INSERT INTO digunakan untuk menambahkan data atau record baru ke dalam sebuah tabel di database.
 Dalam SQL, ada beberapa cara untuk menggunakan perintah INSERT INTO, tergantung pada data yang ingin dimasukkan.
