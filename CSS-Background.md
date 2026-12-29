@@ -5,6 +5,7 @@
 ### owner : Naura Poppy Kirana
 ### description : Dokumentasi mengenai CSS Background yang membahas pengguna warna latar, gambar latar, pengulangan gambar, posisi ganbar saat halaman digulir, dan shorthand property.
 
+
 # CSS BACKGROUNDS
 ### Definisi
 CSS Backgrounds adalah properti CSS yang digunakan untuk memberikan efek atau tampilan latar belakang pada elemen HTML.
