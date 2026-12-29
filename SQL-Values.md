@@ -6,6 +6,7 @@
 ### Description : Dokumentasi perintah Insert Values
 
 # SQL NULL Values
+
 Dalam SQL, NULL digunakan untuk menunjukkan bahwa suatu kolom di dalam tabel tidak memiliki data atau nilainya belum diketahui.
 
 Penggunaan NULL biasanya ditemukan pada kolom yang tidak wajib diisi, sehingga ketika sebuah data baru ditambahkan, kolom tersebut boleh dibiarkan tanpa nilai.
