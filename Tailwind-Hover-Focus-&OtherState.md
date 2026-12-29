@@ -6,6 +6,7 @@
 ### owner : Naura Poppy Kirana
 ### description : Memahami penggunaan interactive states pada Tailwind CSS, meliputi Hover, Focus, dan berbagai state lainnya  untuk mengatur tampilan elemen berdasarkan interaksi pengguna.
 
+
 # STATE INTERAKTIF: HOVER, FOCUS, & OTHER STATES
 ### General
 Tailwind CSS memungkinkan kita mengatur tampilan elemen berdasarkan kondisi tertentu, seperti saat kursor diarahkan ke elemen (hover), saat elemen dipilih atau diklik (focus), dan kondisi lainnya.
